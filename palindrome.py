@@ -3,4 +3,4 @@ text=text.upper()
 if text==text[::-1]:
     print("palidrome")
 else:
-    print("Not Plaindrom")
+    print("Not Plaindrome")
