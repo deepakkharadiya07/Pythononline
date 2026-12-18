@@ -36,4 +36,5 @@ print(a[1])
 '''a=frozenset([1,2,2,2,3,4,5])
 print(a)
 print(type(a))
-a[1]'''
+a[1
+]'''
